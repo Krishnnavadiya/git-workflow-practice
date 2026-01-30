@@ -2,6 +2,10 @@ package com.example;
 
 public class App {
     public static void main(String[] args) {
-        System.out.println("Git Workflow Practice");
+        System.out.println(greet("Parth"));
+    }
+
+    static String greet(String name) {
+        return "Hello, " + name + "!";
     }
 }

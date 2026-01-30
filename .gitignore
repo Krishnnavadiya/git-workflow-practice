@@ -1,0 +1,13 @@
+*.class
+*.log
+.DS_Store
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Maven/Gradle
+target/
+build/
+.gradle/
